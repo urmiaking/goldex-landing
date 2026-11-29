@@ -18,6 +18,6 @@
 
 ## تصاویر ویندوز
 
-`screen_windows_dashboard_dark.png` و `screen_windows_dashboard_light.png` کپی بدون تغییر از `desktop/build/screenshots/dashboard-wide-dark.png` و `dashboard-wide-light.png` در checkout محلی GoldEx Companion هستند. این تصاویر در ۱۱ اکتبر ۲۰۲۶ از اجرای واقعی Compose Desktop در تست‌های رابط ثبت شده‌اند؛ حساب‌ها و اعداد، fixtureهای آزمایشی هستند و اطلاعات مشتری واقعی محسوب نمی‌شوند. مستندات مبدا: `docs/testing/windows-dashboard.md` و `docs/testing/windows-dashboard-parity.md`.
+`screen_windows_dashboard_dark.png` و `screen_windows_dashboard_light.png` کپی بدون تغییر از `desktop/build/screenshots/dashboard-wide-dark.png` و `dashboard-wide-light.png` در checkout محلی GoldEx Companion هستند. این تصاویر در ۱۱ اکتبر ۲۰۲۶ از اجرای واقعی Compose Desktop در تست‌های رابط ثبت شده‌اند؛ حساب‌ها و اعداد، fixtureهای آزمایشی هستند و اطلاعات مشتری واقعی محسوب نمی‌شوند. مستندات مبدا در مخزن Companion قرار دارند. [پیشخوان ویندوز](https://github.com/urmiaking/goldex-companion/blob/main/docs/testing/windows-dashboard.md)، [هم‌خوانی با اندروید](https://github.com/urmiaking/goldex-companion/blob/main/docs/testing/windows-dashboard-parity.md).
 
 تصویر اصلی اندروید، همان `assets/screens/screen_dashboard.png` قبلی پروژه است. قاب‌های دستگاه صرفاً برای معرفی محیط برنامه‌اند؛ نام دستگاه‌ها به معنای محدود بودن سازگاری نرم‌افزار به این دو مدل نیست. علامت‌ها و تصاویر دستگاه‌ها متعلق به سازندگان آن‌ها هستند.
