@@ -1,9 +1,14 @@
 """Verify customer-facing GoldEx offerings and local static dependencies."""
 import json
+import io
+import tarfile
+import tempfile
 import pathlib
 import re
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
+
+from deploy_goldex import unpack
 
 ROOT = pathlib.Path(__file__).resolve().parents[1] / "wwwroot"
 
@@ -64,6 +69,17 @@ def verify():
         assert "offers" not in item, "Do not publish fixed price metadata"
     assert 'id="ticker"' not in source and "js/ticker.js" not in source and "ticker-strip" not in source
     assert "index.html#pricing" in (ROOT / "pricing.html").read_text(encoding="utf-8")
+    # Mirror the deployment archive before it is uploaded to the server.
+    payload = io.BytesIO()
+    with tarfile.open(fileobj=payload, mode="w:gz") as archive:
+        release = json.dumps({"revision": "a" * 40}).encode()
+        entry = tarfile.TarInfo("release.json")
+        entry.size = len(release)
+        archive.addfile(entry, io.BytesIO(release))
+        archive.add(ROOT, arcname="wwwroot")
+    with tempfile.TemporaryDirectory() as destination:
+        revision, digest = unpack(payload.getvalue(), pathlib.Path(destination))
+        assert revision == "a" * 40
     print("GoldEx products, modules, Mini Free/Pro, no public prices, contacts, SEO and local links verified")
 
 
