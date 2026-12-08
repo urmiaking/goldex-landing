@@ -18,41 +18,41 @@ const showcaseData = {
   },
   invoices: {
     title: 'فاکتورها و وضعیت تسویه و بدهی مشتریان',
-    desc: 'ثبت و پیگیری کلیه فاکتورهای خرید، فروش و تعویض طلا، تفکیک فاکتورهای تسویه‌شده، نسیه و معوقه با قابلیت چاپ استاندارد A5 افقی.',
+    desc: 'ثبت و پیگیری کلیه فاکتورهای خرید، فروش و تعویض طلا، تفکیک فاکتورهای تسویه‌شده، نسیه و معوقه با قابلیت چاپ فاکتور با طرح دلخواه.',
     image: 'assets/screens/screen_invoices.png',
     bullets: [
       'تفکیک فاکتورهای نقدی، چکی و مانده‌دار با درصد دقیق وضعیت تسویه',
-      'محاسبه استاندارد طبق ماده ۲۶ مالیات (معافیت اصل طلا، محاسبه سود ۷٪ و اجرت)',
+      'محاسبه اجرت، سود و مالیات با جزئیات قابل بررسی',
       'امکان تعویض طلا، کسر وزن نگین و ثبت اتوماتیک در حساب دفتری مشتری'
     ]
   },
   customers: {
     title: 'دفتر حساب و تراز مشتریان و همکاران کیفی',
-    desc: 'حساب‌کتاب بنکداران، همکاران کیفی، طلاسازان و مشتریان با تراز وزنی طلای ۷۵۰ و تراز ریالی؛ بدون نیاز به داشتن حسابدار یا ثبت سند دستی.',
+    desc: 'حساب‌کتاب بنکداران، همکاران کیفی، طلاسازان و مشتریان با تراز وزنی طلای ۷۵۰ و تراز ریالی؛ با ثبت خودکار گردش حساب.',
     image: 'assets/screens/screen_customers.png',
     bullets: [
       'تراز همزمان به گرم طلای ۱۸ عیار (۷۵۰) و مانده ریالی به تفکیک بدهکار و بستانکار',
-      'ثبت خودکار گردش حساب با هر خرید و فروش بدون نیاز به سند زدن دستی',
+      'ثبت خودکار گردش حساب با هر خرید و فروش با ثبت خودکار گردش حساب',
       'چاپ سریع صورت‌حساب مشتری جهت تسویه حساب‌های فصلی و ماهانه'
     ]
   },
   inventory: {
     title: 'موجودی انبار و گاوصندوق به تفکیک گرمی',
-    desc: 'نظارت دقیق بر کل دارایی طلایی گالری تا صدم گرم؛ تفکیک طلای ساخته‌شده ویترین، آبشده‌های خزانه، طلای کهنه و مستعمل و مسکوکات.',
+    desc: 'نظارت دقیق بر کل دارایی طلایی گالری به تفکیک وزن؛ تفکیک طلای ساخته‌شده ویترین، آبشده‌های خزانه، طلای کهنه و مستعمل و مسکوکات.',
     image: 'assets/screens/screen_inventory.png',
     bullets: [
       'تفکیک دقیق وزن کل به طلای ساخته (ویترین)، آبشده، کهنه و متفرقه، و مسکوکات',
       'ثبت شناسنامه و عکس هر قطعه از لحظه ورود به مغازه تا فروش نهایی',
-      'انبارگردانی آسان و مقایسه موجودی فیزیکی گاوصندوق با نرم‌افزار بدون کسری وزنی'
+      'انبارگردانی آسان و مقایسه موجودی فیزیکی گاوصندوق با نرم‌افزار برای بررسی اختلاف موجودی'
     ]
   },
   smart_tray: {
     title: 'سینی هوشمند؛ نظارت بر طلا روی پیشخوان و اسکن با دوربین',
-    desc: 'هنگام چیدن زیورآلات جلوی مشتری، بارکد قطعات را با دوربین گوشی یا سیستم در چند ثانیه بخوانید. تایمر اختصاصی پیشخوان زمان حضور طلا را می‌شمارد تا در شلوغی مغازه هیچ قطعه‌ای جا نماند یا مفقود نشود. در پایان نیز با یک کلیک فاکتور صادر کنید یا کارها را به ویترین برگردانید.',
+    desc: 'هنگام چیدن زیورآلات جلوی مشتری، بارکد قطعات را با دوربین گوشی یا سیستم در چند ثانیه بخوانید. تایمر اختصاصی پیشخوان زمان حضور طلا را می‌شمارد تا پیگیری قطعات در شلوغی مغازه آسان‌تر شود. در پایان نیز با یک کلیک فاکتور صادر کنید یا کارها را به ویترین برگردانید.',
     image: 'assets/screens/screen_smart_tray_desktop.png',
     bullets: [
       'اسکن بارکد انواع طلا و جواهر با دوربین گوشی یا لپ‌تاپ بدون نیاز به بارکدخوان فیزیکی',
-      'تایمر هوشمند پیشخوان برای پیشگیری از مفقودی یا سرقت طلا در شلوغی مغازه',
+      'تایمر هوشمند پیشخوان برای کمک به کنترل قطعات روی پیشخوان',
       'تفکیک کارهای انتخابی مشتری برای صدور فاکتور یا بازگشت باقی طلاها به ویترین با یک کلیک'
     ]
   },
@@ -64,10 +64,10 @@ const showcaseData = {
   },
   vitrine: {
     title: 'ویترین و کاتالوگ آنلاین اختصاصی گالری',
-    desc: 'ویترین ۲۴ ساعته اینترنتی با نام و نشان گالری شما؛ قیمت تمام کارها متناسب با نوسان مظنه بازار در هر لحظه به‌روز شده و مشتری مستقیم در واتساپ سفارش می‌دهد.',
+    desc: 'ویترین ۲۴ ساعته اینترنتی با نام و نشان گالری شما؛ قیمت تمام کارها متناسب با نوسان مظنه بازار به‌روز می‌شود و مشتری مستقیم در واتساپ سفارش می‌دهد.',
     image: 'assets/screens/screen_vitrine.png',
     bullets: [
-      'محاسبه خودکار قیمت روز کارها متناسب با نوسان ثانیه‌ای مظنه بازار طلا',
+      'محاسبه خودکار قیمت روز کارها متناسب با نرخ روز طلا',
       'دسته‌بندی منظم محصولات (النگو، انگشتر، دستبند، گردنبند، نیم‌ست و...) همراه با عکس',
       'دکمه سفارش و استعلام فوری مشتری در واتساپ رسمی گالری'
     ]
@@ -271,144 +271,13 @@ document.addEventListener('DOMContentLoaded', () => {
   // 9. AI Assistant Chat Simulator
   initAiChatSimulator();
 
-  // 10. Luxury 3D Bank Card Interactions & Copy Feedback
-  initBankCardInteraction();
-});
-
-// 3D Bank Card Flip, Entrance Animation & Clipboard Copying
-function initBankCardInteraction() {
-  const cardContainer = document.getElementById('luxury-bank-card-container');
-  const cardInner = document.getElementById('luxury-bank-card');
-
-  if (!cardContainer || !cardInner) return;
-
-  // 1. Entrance animation on scroll via IntersectionObserver
-  if ('IntersectionObserver' in window) {
-    const cardObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          cardContainer.classList.add('in-view');
-          cardObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.2 });
-    cardObserver.observe(cardContainer);
-  } else {
-    cardContainer.classList.add('in-view');
-  }
-
-  // 2. Flip functionality when clicking anywhere on the card
-  function toggleFlip(e) {
-    // If click was directly on an inline copy button, do not flip
-    if (e && e.target && e.target.closest('.copy-field-btn')) {
-      return;
-    }
-    cardInner.classList.toggle('flipped');
-  }
-
-  cardInner.addEventListener('click', toggleFlip);
-
-  // 3. Clipboard copy handler with Toast feedback (no innerHTML label mutation)
-  const copyButtons = document.querySelectorAll('[data-copy]');
-  copyButtons.forEach(btn => {
-    btn.addEventListener('click', async (e) => {
-      e.stopPropagation();
-      const textToCopy = btn.getAttribute('data-copy');
-      if (!textToCopy) return;
-
-      const success = await copyToClipboard(textToCopy);
-      if (success) {
-        btn.classList.add('copied');
-
-        if (textToCopy.startsWith('6037')) {
-          showToast('شماره کارت بانکی با موفقیت کپی شد ✓');
-        } else if (textToCopy.startsWith('IR')) {
-          showToast('شماره شبا حساب با موفقیت کپی شد ✓');
-        } else {
-          showToast('با موفقیت در کلیپ‌بورد کپی شد ✓');
-        }
-
-        setTimeout(() => {
-          btn.classList.remove('copied');
-        }, 1400);
-      }
+  document.querySelectorAll('[data-showcase]').forEach(link => {
+    link.addEventListener('click', () => {
+      document.querySelector('.showcase-tab-btn[data-tab="' + link.dataset.showcase + '"]')?.click();
     });
   });
-}
+});
 
-// Copy to clipboard with legacy fallback
-async function copyToClipboard(text) {
-  try {
-    if (navigator.clipboard && window.isSecureContext) {
-      await navigator.clipboard.writeText(text);
-      return true;
-    }
-  } catch (err) {
-    console.warn('Clipboard API failed, using textarea fallback', err);
-  }
-
-  try {
-    const textArea = document.createElement('textarea');
-    textArea.value = text;
-    textArea.style.position = 'fixed';
-    textArea.style.left = '-9999px';
-    textArea.style.top = '-9999px';
-    document.body.appendChild(textArea);
-    textArea.focus();
-    textArea.select();
-    const successful = document.execCommand('copy');
-    textArea.remove();
-    return successful;
-  } catch (err) {
-    console.error('Fallback copy failed', err);
-    return false;
-  }
-}
-
-// Sleek floating toast feedback
-function showToast(message) {
-  let toast = document.getElementById('goldex-toast');
-  if (!toast) {
-    toast = document.createElement('div');
-    toast.id = 'goldex-toast';
-    toast.style.cssText = `
-      position: fixed;
-      bottom: 2.2rem;
-      left: 50%;
-      transform: translateX(-50%) translateY(80px);
-      background: rgba(15, 23, 42, 0.96);
-      border: 1.5px solid #10B981;
-      color: #FFFFFF;
-      padding: 0.85rem 1.6rem;
-      border-radius: 9999px;
-      font-size: 0.95rem;
-      font-weight: 700;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45), 0 0 16px rgba(16, 185, 129, 0.3);
-      z-index: 99999;
-      transition: transform 0.32s cubic-bezier(0.18, 0.9, 0.25, 1.15), opacity 0.3s ease;
-      opacity: 0;
-      pointer-events: none;
-      direction: rtl;
-      font-family: inherit;
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-    `;
-    document.body.appendChild(toast);
-  }
-
-  toast.innerHTML = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> <span>${message}</span>`;
-  toast.style.transform = 'translateX(-50%) translateY(0)';
-  toast.style.opacity = '1';
-
-  clearTimeout(toast._timeout);
-  toast._timeout = setTimeout(() => {
-    toast.style.transform = 'translateX(-50%) translateY(80px)';
-    toast.style.opacity = '0';
-  }, 2400);
-}
-
-// AI Chat Simulator Engine
 function initAiChatSimulator() {
   const chatBody = document.getElementById('ai-chat-body');
   const promptBtns = document.querySelectorAll('.prompt-btn');
@@ -428,7 +297,7 @@ function initAiChatSimulator() {
           <div class="ai-card-row"><span>مظنه خام:</span><span>۲۵٬۷۹۲٬۲۰۰ تومان</span></div>
           <div class="ai-card-row"><span>اجرت ساخت (۱۸٪):</span><span>۲۵٬۱۶۳٬۵۰۰ تومان</span></div>
           <div class="ai-card-row"><span>سود طلافروش (۷٪):</span><span>۱۱٬۵۷۹٬۰۰۰ تومان</span></div>
-          <div class="ai-card-row"><span>مالیات ارزش‌افزوده (ماده ۲۶):</span><span>۳٬۶۷۴٬۲۰۰ تومان</span></div>
+          <div class="ai-card-row"><span>مالیات ارزش‌افزوده:</span><span>۳٬۶۷۴٬۲۰۰ تومان</span></div>
           <div class="ai-card-row"><span>مبلغ نهایی فاکتور:</span><span>۱۸۰٬۲۱۴٬۰۰۰ تومان</span></div>
         </div>
         <p style="margin-top: 0.5rem; font-size: 0.85rem; color: var(--bull-green-text);">✓ ثبت خودکار در دفتر حساب مشتری | آماده چاپ A5 افقی و ارسال پیامک</p>

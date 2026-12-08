@@ -12,10 +12,8 @@ Every deployment publishes `reg.goldexsoft.ir/goldex-landing:main-<full-commit>`
 
 For manual rollback, tag the desired rollback image as `reg.goldexsoft.ir/goldex-landing:latest`, then run `docker compose -f /home/user/goldex-landing/docker-compose.yaml up -d --no-deps --no-build --pull never goldex-landing`. Publish that restored `latest` tag to the registry if retaining the rollback. Public HTML is compared with the checked-out source after deployment.
 
-## مشاوره و استعلام قیمت
+## محتوای معرفی محصولات
 
-طرح‌های گلدکس مینی، جامع ابری و سرور محلی با امکانات فعلی حفظ شده‌اند. مبلغ و تخفیف عمومی نرم‌افزار از HTML، اطلاعات جست‌وجو، FAQ، ترجمه‌های انگلیسی/ترکی و رندر قدیمی قیمت حذف شده است. هر طرح مسیر تلگرام و تماس فروش دارد؛ راهنمای واریز عمومی به دریافت پیشنهاد و تأیید شرایط پیش از پرداخت تبدیل شده است.
+صفحه اصلی شامل گلدکس جامع (Basic، Pro و Ultimate)، ماژول‌های اختصاصی و گلدکس مینی (Free و Pro) است. قیمت و تخفیف عمومی، اطلاعات واریز، نسخه محلی و تابلوی چرخان نرخ‌های نمونه منتشر نمی‌شوند. دریافت دمو و تماس برای مشاوره جایگزین قیمت‌گذاری عمومی است. فروش اقساطی به عنوان قابلیت در حال آماده‌سازی معرفی می‌شود.
 
-لایسنس جامع ابری دائمی و سال اول میزبانی، پشتیبانی و به‌روزرسانی رایگان است. تمدید خدمات از سال دوم طبق تعرفه سالانه انجام می‌شود و خرید مجدد لایسنس نیست. این تغییر، شرایط لایسنس یا قابلیت‌های مینی و سایر نسخه‌ها را عوض نمی‌کند.
-
-انتشار با پوش به `main` و بدون مرحله تست انجام می‌شود. بررسی در دسترس بودن کانتینر و تطبیق HTML بعد از انتشار، برای تشخیص خطای استقرار و بازگشت خودکار حفظ شده است.
+پیش از پوش، `python deployment/verify_site.py` و آزمون‌های استقرار اجرا شوند. انتشار روی `main` فقط کانتینر سایت معرفی گلدکس را تغییر می‌دهد و بررسی HTTP و تطبیق HTML عمومی پس از انتشار حفظ شده است.

@@ -1,0 +1,38 @@
+/* GoldEx product and module presentation, 2026-12-08 */
+.sales-section{padding-block:clamp(3.4rem,7vw,6rem);scroll-margin-top:calc(var(--header-height) + 12px)}
+.sales-dot{width:8px;height:8px;background:var(--primary);border-radius:50%;box-shadow:0 0 14px var(--primary)}
+.sales-product-grid,.sales-mini-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.sales-product,.sales-plan,.sales-module{min-width:0;background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);overflow:hidden}
+.sales-product,.sales-plan{padding:clamp(1.3rem,3vw,2.1rem);display:flex;flex-direction:column;align-items:flex-start;gap:.8rem}
+.sales-product-main,.sales-plan-featured{border-color:var(--border-gold-strong);background:linear-gradient(155deg,rgba(212,175,55,.09),transparent 65%),var(--bg-card)}
+.sales-product-logo{object-fit:contain;border-radius:14px;display:block}
+.sales-eyebrow{font-size:.82rem;font-weight:700;color:var(--text-gold);display:block;letter-spacing:.01em}
+.sales-product h3,.sales-plan h3,.sales-module h3{font-size:clamp(1.25rem,2.4vw,1.65rem);line-height:1.5;margin:0;color:var(--text-primary)}
+.sales-product p,.sales-plan p,.sales-module p,.sales-mini-heading p,.sales-contact p{color:var(--text-secondary);font-size:.95rem;line-height:1.9;margin:0}
+.sales-pill-list{display:flex;flex-wrap:wrap;gap:.4rem;margin:.3rem 0 1rem}
+.sales-pill-list span{color:var(--text-secondary);background:var(--bg-input);border:1px solid var(--border-subtle);padding:.35rem .65rem;border-radius:var(--radius-sm);font-size:.8rem}
+.sales-product .btn-gold,.sales-product .btn-secondary,.sales-plan .btn-gold,.sales-plan .btn-secondary{width:100%;justify-content:center;margin-top:auto;text-align:center}
+.sales-module-grid,.sales-plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}
+.sales-module{display:flex;flex-direction:column}
+.sales-module-preview{width:100%;aspect-ratio:16/10;border:0;background:var(--bg-surface);cursor:zoom-in;display:block;overflow:hidden;padding:0}
+.sales-module-preview img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .35s ease}
+.sales-module-preview:hover img{transform:scale(1.035)}
+.sales-ai-preview img{object-fit:cover;object-position:center 22%}
+.sales-module-body{display:flex;flex:1;flex-direction:column;gap:.6rem;padding:1.35rem}
+.sales-link{color:var(--text-gold);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem;margin-top:auto;min-height:44px;font-size:.88rem}
+.sales-link:hover{text-decoration:underline}
+.sales-editions{background:var(--bg-surface);border-block:1px solid var(--border-subtle)}
+.sales-checklist{list-style:none;padding:0;margin:.45rem 0 1.1rem;width:100%;display:grid;gap:.75rem}
+.sales-checklist li{display:flex;gap:.6rem;color:var(--text-secondary);font-size:.9rem;line-height:1.65;align-items:flex-start}
+.sales-checklist li::before{content:'✓';color:var(--text-gold);font-weight:800;flex:0 0 auto}
+.sales-plan-note{font-size:.88rem;color:var(--text-muted);text-align:center;margin:1.25rem auto 0;max-width:780px;line-height:1.9}
+.sales-mini-heading{display:flex;align-items:center;gap:1rem;margin-bottom:1.8rem;max-width:850px}
+.sales-mini-heading img{object-fit:contain;border-radius:18px;flex:none}
+.sales-mini-heading h2,.sales-contact h2{font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.5;margin:.25rem 0 .5rem}
+.sales-contact{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:2rem;background:linear-gradient(145deg,rgba(212,175,55,.10),transparent 65%),var(--bg-card);border:1px solid var(--border-gold);border-radius:var(--radius-xl);padding:clamp(1.25rem,4vw,3rem)}
+.sales-contact-actions{display:grid;gap:.65rem;min-width:0}
+.sales-contact-actions a{justify-content:center;text-align:center;flex-wrap:wrap}
+.sales-contact-actions bdi{font-size:.85em}
+@media(max-width:900px){.sales-module-grid,.sales-plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sales-plan-grid .sales-plan:last-child{grid-column:1/-1}.sales-contact{grid-template-columns:1fr;gap:1.2rem}}
+@media(max-width:600px){.sales-product-grid,.sales-mini-grid,.sales-module-grid,.sales-plan-grid{grid-template-columns:1fr}.sales-plan-grid .sales-plan:last-child{grid-column:auto}.sales-mini-heading{align-items:flex-start;gap:.8rem}.sales-mini-heading img{width:54px;height:54px}.sales-contact-actions a{white-space:normal}.sales-module-preview{aspect-ratio:16/9}.sales-ai-preview img{object-position:center 17%}.sales-section{padding-block:2.8rem}}
+@media(prefers-reduced-motion:reduce){.sales-module-preview img{transition:none}}
